@@ -22,11 +22,8 @@ jobs:
     strategy:
       matrix:
         os: [ubuntu-latest, macos-latest]
-        php-version: [ '8.2', '8.3', '8.4', '8.5', '8.6' ]
+        php-version: [ '8.3', '8.4', '8.5', '8.6' ]
         swoole-version: [ 'v6.2.7', 'v6.3.0', 'master' ]
-        include:
-          - php-version: '8.2'
-            swoole-version: 'v4.8.13'
       max-parallel: 10
       fail-fast: false
     env:
